@@ -20,7 +20,7 @@ logger = logging.getLogger(__name__)
 BOT_TOKEN = "8670119672:AAGhWpmQHROLFJwHg1PDQ2oeBO2JJMqBtWA"
 API_ID = 6435225
 API_HASH = "4e984ea35f854762dcde906dce426c2d"
-MONGODB_URI = "mongodb+srv://userbot:userbot"
+MONGODB_URI = "mongodb+srv://kebefal214_db_user:QL7C9fzm9UKhmx1r@cluster0.wenb2lo.mongodb.net/?appName=Cluster0"
 DB_NAME = "telegram_bot"
 ADMIN_ID = 7081182827
 START_IMAGE_URL = "https://files.catbox.moe/mtdlde.jpg"
